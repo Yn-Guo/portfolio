@@ -58,7 +58,10 @@ function ProjectCard({
 
   return (
     <div className="border-border break-inside-avoid overflow-hidden rounded-xl border">
-      <CardImage src={project.images?.[0]} alt={name} />
+      <CardImage
+        src={project.applicationImage ?? project.images?.[0]}
+        alt={name}
+      />
       <div className="p-3">
         <p className="text-foreground text-[11px] leading-snug font-semibold">
           {name}

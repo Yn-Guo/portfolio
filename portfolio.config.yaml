@@ -261,6 +261,7 @@ projects:
     featured: true
     imageUrl: "projects/sports-center-shenzhen-1.jpg"
     images: [projects/sports-center-shenzhen-1.jpg, projects/sports-center-shenzhen-2.jpg]
+    applicationImage: "projects/sports-center-shenzhen-2-card.jpg"
     diagram: "long-span"
     diagramLabel: "Spatial steel system"
     metrics:

@@ -85,6 +85,8 @@ const rawConfig = rawConfigYaml as unknown as {
     featured: boolean;
     imageUrl?: string;
     images?: string[];
+    /** Image used on the resume + project portfolio cards (defaults to images[0]). */
+    applicationImage?: string;
     diagram?: string;
     diagramLabel?: string;
     metrics?: { value: string; label: string }[];
