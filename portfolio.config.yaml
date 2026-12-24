@@ -117,7 +117,7 @@ about: |
 
   Structural engineer and computational designer, researcher with 15+ years spanning large-scale building structures and high-performance fibre-composite systems.
 
-  Ph.D. from the University of Stuttgart (defended successfully, 2026).
+  Dr.-Ing. from the University of Stuttgart (2026).
 
 
 # ── Stats ──────────────────────────────────────────────────────────────
@@ -242,15 +242,15 @@ projects:
     liveUrl: ""
     repoUrl: ""
     featured: true
-    imageUrl: "intcd-fibre-component.jpg"
-    images: [intcd-fibre-component.jpg, intcd-fibre-component-2.jpg]
+    imageUrl: "projects/intcd-fibre-component.jpg"
+    images: [projects/intcd-fibre-component.jpg, projects/intcd-fibre-component-2.jpg]
     diagram: "cfw"
     diagramLabel: "Fibre layout + verification"
     metrics:
       - { value: "CFW", label: "fabrication" }
       - { value: "FEM", label: "uncertainty" }
       - { value: "Tests", label: "verification" }
-    publicReady: false
+    publicReady: true
   - name: "Cultural and sports center (spatial steel), Shenzhen"
     nameZh: "某文体中心（空间钢结构），深圳"
     description: "Structural concept, preliminary design and code review for an interlocking cultural-sports complex. The spatial steel system combines cantilevers, transfer and reinforcement trusses with a braced core and large external supports; feasibility was cross-checked with a 1:20 physical structural model."
@@ -276,9 +276,9 @@ projects:
     liveUrl: "https://www.itke.uni-stuttgart.de/research/icd-itke-research-pavilions/itech-research-pavilion-2024/"
     repoUrl: ""
     featured: false
-    images: [itech-research-pavilion-2024.jpg]
+    images: [projects/itech-research-pavilion-2024.jpg]
     diagram: "cfw"
-    publicReady: false
+    publicReady: true
   - name: "livMatS Pavilion"
     nameZh: "livMatS Pavilion"
     description: "First building with a fully robotically wound flax-fibre load-bearing structure; FEM studies of global and component behaviour during the student research phase, later supporting final construction."
@@ -287,9 +287,9 @@ projects:
     liveUrl: "https://www.itke.uni-stuttgart.de/research/icd-itke-research-pavilions/livMatS-pavilion-2020-21/"
     repoUrl: ""
     featured: false
-    images: [livmats-pavilion.jpg, livmats-pavilion-2.jpg]
+    images: [projects/livmats-pavilion.jpg, projects/livmats-pavilion-2.jpg]
     diagram: "cfw"
-    publicReady: false
+    publicReady: true
   - name: "High-rise office tower, Xi'an"
     nameZh: "某超高层办公楼，西安"
     description: "Structural consultancy and special steel design for a 220 m class tower using a steel-plate shear-wall core, CFST columns and steel trusses."
@@ -360,7 +360,7 @@ projects:
 # ── Education ──────────────────────────────────────────────────────────
 education:
   - institution: "University of Stuttgart, Germany"
-    degree: "Ph.D. (defended successfully, 2026) — FEM-based structural design of coreless filament-wound composites"
+    degree: "Dr.-Ing. (2026) — FEM-based structural design of coreless filament-wound composites"
     period: "2020.12 – 2025.12"
   - institution: "University of Stuttgart, Germany"
     degree: "M.Sc. ITECH — Integrative Technologies & Architectural Design Research (International Course)"
@@ -618,7 +618,7 @@ resume:
     contact:
       email: "yuukawa0324@gmail.com"
     summary: |
-      Structural engineer and computational design researcher with 15+ years spanning large-scale building structures and high-performance fibre-composite systems. Ph.D. from the University of Stuttgart (defended 2026) on FEM-based design of coreless filament-wound composites. Combines classical structural engineering with simulation, optimisation and data-driven methods, from concept and verification to fabrication-ready results.
+      Structural engineer and computational design researcher with 15+ years spanning large-scale building structures and high-performance fibre-composite systems. Dr.-Ing. from the University of Stuttgart (2026) on FEM-based design of coreless filament-wound composites. Combines classical structural engineering with simulation, optimisation and data-driven methods, from concept and verification to fabrication-ready results.
     skills:
       - category: "Structural Engineering & Design"
         items: [High-rise & long-span structures, Full design cycle, Stability, seismic & wind, Codes & peer review]
@@ -687,7 +687,7 @@ resume:
         year: "2024"
         url: "https://doi.org/10.1093/jcde/qwae048"
     education:
-      - degree: "Ph.D. — FEM-based design of coreless filament-wound structural component"
+      - degree: "Dr.-Ing. — FEM-based design of coreless filament-wound structural component"
         institution: "University of Stuttgart, Germany"
         period: "2020.12 – 2025.12"
       - degree: "M.Sc. ITECH — Integrative Technologies & Architectural Design Research"
@@ -708,7 +708,7 @@ resume:
     contact:
       email: "yunerosa@163.com"
     summary: |
-      结构工程师与计算设计(Computational Design)研究者，15 年以上大型建筑结构与高性能纤维复合材料体系经验。斯图加特大学博士（2026 年完成答辩），研究基于有限元的无芯缠绕纤维构件设计。兼具传统结构工程能力与仿真、优化、数据驱动方法，覆盖从概念设计、验证到可制造交付的全过程。
+      结构工程师与计算设计(Computational Design)研究者，15 年以上大型建筑结构与高性能纤维复合材料体系经验。斯图加特大学博士（2026），研究基于有限元的无芯缠绕纤维构件设计。兼具传统结构工程能力与仿真、优化、数据驱动方法，覆盖从概念设计、验证到可制造交付的全过程。
     skills:
       - category: "结构工程与设计"
         items: [超高层/复杂综合体/大跨结构, 全过程设计, 稳定分析, 地震与风设计, 规范与审查]

@@ -14,9 +14,9 @@ dist/
 !/public/resume.md
 !/public/blog/
 
-# Watermarked project imagery cleared for publication. Only the files listed
-# below are published; everything else in public/projects/ (the institute fibre
-# projects, still pending permission) stays local.
+# Watermarked project imagery cleared for publication (including the three
+# institute fibre projects, cleared 2026-12-24). Only the files listed below
+# are published; everything else in public/projects/ stays local.
 !/public/projects/
 /public/projects/*
 !/public/projects/ai-ml-toolkit-collage.jpg
@@ -27,6 +27,11 @@ dist/
 !/public/projects/glass-staircase-beijing.jpg
 !/public/projects/highrise-office-xian-1.jpg
 !/public/projects/highrise-office-xian-2.jpg
+!/public/projects/intcd-fibre-component-2.jpg
+!/public/projects/intcd-fibre-component.jpg
+!/public/projects/itech-research-pavilion-2024.jpg
+!/public/projects/livmats-pavilion-2.jpg
+!/public/projects/livmats-pavilion.jpg
 !/public/projects/mixed-tower-xiamen.jpg
 !/public/projects/seafront-buildings-rizhao-1.jpg
 !/public/projects/seafront-buildings-rizhao-2.jpg
