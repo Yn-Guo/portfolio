@@ -708,18 +708,18 @@ resume:
     contact:
       email: "yunerosa@163.com"
     summary: |
-      结构工程师与计算设计(Computational Design)研究者，15 年以上大型建筑结构与高性能纤维复合材料体系经验。斯图加特大学博士（2026），研究基于有限元的无芯缠绕纤维构件设计。兼具传统结构工程能力与仿真、优化、数据驱动方法，覆盖从概念设计、验证到可制造交付的全过程。
+      结构工程师与计算设计(Computational Design)研究者，15 年以上大型建筑结构与高性能纤维复合材料体系经验。2026年获得斯图加特大学建筑结构与结构设计专业工程博士，研究基于有限元的无芯缠绕纤维构件设计。兼具传统结构工程能力与仿真、优化、数据与检测，覆盖从概念设计、验证到可制造交付的全过程。
     skills:
       - category: "结构工程与设计"
         items: [超高层/复杂综合体/大跨结构, 全过程设计, 稳定分析, 地震与风设计, 规范与审查]
+      - category: "复合材料结构与智能建造"
+        items: [无芯缠绕（CFW）, 天然纤维复合材料, 机器人建造, 试验与验证]
       - category: "仿真与分析"
         items: [非线性有限元（ANSYS）, 屈曲分析, 层叠系数, 不确定性, ETABS / SAP2000 / SOFiSTiK]
-      - category: "复合材料与机器人建造"
-        items: [无芯缠绕（CFW）, 天然纤维复合材料, 机器人建造, 试验与验证]
       - category: "计算设计"
         items: [Python 自动化, Rhino / Grasshopper, 仿真流程, 工程工具开发]
       - category: "工程流程与质量"
-        items: [契约式数据建模, 验证与回归, 交接文档, 人机协作方法]
+        items: [基于材料和工艺创新的设计协同设计框架, 数据管理与质量控制, 设计方法论]
     experience:
       - role: "科研助理 / 博士研究员"
         company: "斯图加特大学 ITKE，德国"
@@ -727,7 +727,7 @@ resume:
         description: "从事无芯缠绕纤维复合材料结构构件的有限元分析和结构设计，覆盖材料表征、全过程多尺度建模与不确定性验证。"
         highlights:
           - "参与获奖建成示范项目（livMatS、ITECH Pavilion、BamX!、LightPRO），重点负责结构方向"
-          - "提出基于层合参数与多目标优化的快速前期设计方法"
+          - "提出基于层叠参数（lamination parameter）与多目标优化的快速前期设计方法"
           - "协同设计流程；ITECH 教学与论文指导"
       - role: "项目工程师 → 项目主管"
         company: "HJI International（结构咨询），北京"
@@ -744,11 +744,11 @@ resume:
         highlights: []
     projects:
       - name: "AI 辅助机器学习与协作方法论"
-        description: "契约驱动的 Rhino/Grasshopper–ANSYS 流程，约 12,000 组 CFW 数据的物理信息机器学习特征研究。"
+        description: "契约驱动的 Rhino/Grasshopper–ANSYS 流程，基于设计数据和物理约束机器学习的设计方法开发。"
       - name: "IntCDC 建筑纤维构件"
         description: "将博士研究流程完整应用于构件：基于有限元仿真的纤维排布预测、考虑不确定性的多尺度分析，以及受力试验验证。"
       - name: "livMatS Pavilion"
-        description: "首个全机器人缠绕亚麻纤维承重结构；承担初期有限元研究与建成支持。"
+        description: "首个全机器人缠绕亚麻纤维承重结构；承担有限元研究与建成支持。"
       - name: "某文体中心（空间钢结构），深圳"
         description: "复杂空间钢结构概念、扩初与超限审查；包含悬挑、转换，支撑结构与 1:20 实体模型验证。"
       - name: "某超高层办公楼，西安"
